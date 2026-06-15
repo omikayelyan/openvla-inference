@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.mp4
+*.jpg
+*.jpeg
+*.png
+*.egg-info/
+.cache/
+.ipynb_checkpoints/
